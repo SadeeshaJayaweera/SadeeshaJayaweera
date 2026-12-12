@@ -201,15 +201,6 @@ iterate and simplify.
 <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
 </p>
 
-### Veterinary Practice Management Integrations
-
-<p>
-<img src="https://img.shields.io/badge/Impromed-1769D2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SyncroVet-1769D2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ezyVet-1769D2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Cornerstone-1769D2?style=for-the-badge"/>
-</p>
-
 ---
 
 ## 🚀 Things I'm Building & Exploring
