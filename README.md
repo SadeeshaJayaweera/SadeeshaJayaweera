@@ -298,6 +298,42 @@ Experimenting with AI where it can make software more useful, intelligent or eff
 </tr>
 </table>
 
+<br/>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<a href="https://github.com/SadeeshaJayaweera">
+<img height="180em" src="./profile/stats.svg" alt="GitHub Statistics"/>
+</a>
+
+<a href="https://github.com/SadeeshaJayaweera">
+<img height="180em" src="./profile/top-langs.svg" alt="Top Languages"/>
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<a href="https://user-badge.committers.top/sri_lanka/SadeeshaJayaweera">
+<img src="https://user-badge.committers.top/sri_lanka/SadeeshaJayaweera.svg" alt="Sri Lanka GitHub Commits Ranking"/>
+</a>
+
+<a href="https://user-badge.committers.top/sri_lanka_public/SadeeshaJayaweera">
+<img src="https://user-badge.committers.top/sri_lanka_public/SadeeshaJayaweera.svg" alt="Sri Lanka GitHub Contributions Ranking"/>
+</a>
+
+</div>
+
+<br/>
+
+---
+
 ## 🏆 Achievements & Certifications
 
 <div align="center">
