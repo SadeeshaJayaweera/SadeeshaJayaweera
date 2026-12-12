@@ -304,17 +304,7 @@ Experimenting with AI where it can make software more useful, intelligent or eff
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-
-<a href="https://github.com/SadeeshaJayaweera">
-<img height="180em" src="./profile/stats.svg" alt="GitHub Statistics"/>
-</a>
-
-<a href="https://github.com/SadeeshaJayaweera">
-<img height="180em" src="./profile/top-langs.svg" alt="Top Languages"/>
-</a>
-
-</div>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=SadeeshaJayaweera&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=SadeeshaJayaweera&include_all_commits=true&theme=light_github)
 
 <br/>
 
