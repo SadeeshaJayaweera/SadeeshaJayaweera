@@ -1,34 +1,42 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Sadeesha%20Jayaweera&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=fff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,35:102B50,70:1769D2,100:22D3EE&height=200&section=header&text=Sadeesha%20Jayaweera&fontSize=68&fontAlignY=35&animation=twinkling&fontColor=FFFFFF" width="100%"/>
 
+<br/>
 
 <a href="https://readme-typing-svg.demolab.com">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&duration=3000&pause=1000&color=FF9526&center=true&vCenter=true&multiline=true&repeat=true&width=1100&height=120&lines=Product+Support+Engineer+%7C+SaaS+%26+Technical+Problem+Solving;Customer+Success+Engineering+%7C+DevOps+%26+Cloud;Software+Engineering+%7C+Building+Solutions+for+Real-World+Problems"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&multiline=true&repeat=true&width=1100&height=120&lines=Product+Support+Engineer+%7C+SaaS+%26+Technical+Problem+Solving;Customer+Success+Engineering+%7C+DevOps+%26+Cloud;Software+Engineering+%7C+Building+Solutions+for+Real-World+Problems"
     alt="Product Support Engineer, Customer Success Engineering, DevOps, Cloud and Software Engineering"
   />
 </a>
+
 <br/>
 
 <a href="https://www.linkedin.com/in/sadeesha-jayaweera">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://sadeeshajayaweera.github.io">
-<img src="https://img.shields.io/badge/Portfolio-Visit-FF9526?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit-1769D2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="mailto:sadeesha.jayaweera@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact-DB5260?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
+</div>
 
-</div><br>
+<br/>
+
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=sadeeshajayaweera&label=Profile%20Views&color=FF9526&style=flat-square" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/sadeeshajayaweera?label=Followers&style=flat-square&color=FF9526" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/sadeeshajayaweera?label=Stars&style=flat-square&color=FF9526" alt="Stars"/>
+<img src="https://komarev.com/ghpvc/?username=sadeeshajayaweera&label=Profile%20Views&color=1769D2&style=flat-square" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/sadeeshajayaweera?label=Followers&style=flat-square&color=1769D2" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/sadeeshajayaweera?label=Stars&style=flat-square&color=1769D2" alt="Stars"/>
+
 </div>
+
+---
 
 ## 👨‍💻 About Me
 
@@ -46,7 +54,7 @@ That often turns into a small application, automation, internal tool, API integr
 
 I'm particularly interested in building software that solves **specific, observable problems** rather than building technology for its own sake.
 
-Currently completing my **BSc (Hons) in Software Engineering at NSBM Green University**.
+**Graduated with First Class Honours in BSc (Hons) Software Engineering at NSBM Green University.**
 
 ### What I Like Building
 
@@ -110,6 +118,7 @@ iterate and simplify.
 </div>
 
 ---
+
 ## 🧰 Technical Stack
 
 ### Languages
@@ -142,7 +151,7 @@ iterate and simplify.
 <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REST_APIs-1769D2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white"/>
 </p>
 
@@ -159,17 +168,50 @@ iterate and simplify.
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 </p>
 
-### API & Engineering Tools
+### Customer Success, Technical Support & L2 Investigation
+
+<p>
+<img src="https://img.shields.io/badge/Freshdesk-00B986?style=for-the-badge&logo=freshdesk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Zendesk-03363D?style=for-the-badge&logo=zendesk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+<img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white"/>
+<img src="https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white"/>
+</p>
+
+### API Testing, Troubleshooting & Investigation
 
 <p>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 <img src="https://img.shields.io/badge/Insomnia-4000BF?style=for-the-badge&logo=insomnia&logoColor=white"/>
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/>
 <img src="https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST%20API%20Debugging-1769D2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Integration%20Troubleshooting-102B50?style=for-the-badge"/>
+</p>
+
+### Developer Tools & Workflow
+
+<p>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
+</p>
+
+### Veterinary Practice Management Integrations
+
+<p>
+<img src="https://img.shields.io/badge/Impromed-1769D2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SyncroVet-1769D2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ezyVet-1769D2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cornerstone-1769D2?style=for-the-badge"/>
 </p>
 
 ---
+
 ## 🚀 Things I'm Building & Exploring
 
 <table>
@@ -213,18 +255,20 @@ Experimenting with AI where it can make software more useful, intelligent or eff
 
 </tr>
 </table>
-<br>
+
+<br/>
 
 ---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
 <a href="https://github.com/SadeeshaJayaweera">
 
-<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=sadeeshajayaweera&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SadeeshaJayaweera&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&title_color=60A5FA&text_color=C9D7E8&icon_color=22D3EE&rank_icon=github" alt="GitHub Statistics"/>
 
-<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sadeeshajayaweera&layout=compact&langs_count=8&theme=algolia&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SadeeshaJayaweera&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=60A5FA&text_color=C9D7E8" alt="Top Languages"/>
 
 </a>
 
@@ -243,9 +287,11 @@ Experimenting with AI where it can make software more useful, intelligent or eff
 </a>
 
 </div>
-<br>
+
+<br/>
 
 ---
+
 ## 🏆 Achievements & Certifications
 
 <div align="center">
@@ -256,8 +302,8 @@ Experimenting with AI where it can make software more useful, intelligent or eff
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Hacktoberfest-Participant-FF9526?style=for-the-badge&logo=hacktoberfest&logoColor=white"/>
-<img src="https://img.shields.io/badge/Open_Source-Contributor-FF9526?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hacktoberfest-Participant-1769D2?style=for-the-badge&logo=hacktoberfest&logoColor=white"/>
+<img src="https://img.shields.io/badge/Open_Source-Contributor-1769D2?style=for-the-badge&logo=github&logoColor=white"/>
 
 </div>
 
@@ -272,7 +318,7 @@ Experimenting with AI where it can make software more useful, intelligent or eff
 </a>
 
 <a href="https://sadeeshajayaweera.github.io">
-<img src="https://img.shields.io/badge/Portfolio-FF9526?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-1769D2?style=for-the-badge&logo=google-chrome&logoColor=white"/>
 </a>
 
 <a href="mailto:sadeesha.jayaweera@gmail.com">
@@ -296,5 +342,5 @@ Experimenting with AI where it can make software more useful, intelligent or eff
 </div>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,35:102B50,70:1769D2,100:22D3EE&height=120&section=footer&animation=twinkling" width="100%"/>
 </div>
