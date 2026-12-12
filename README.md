@@ -307,12 +307,26 @@ Experimenting with AI where it can make software more useful, intelligent or eff
 <div align="center">
 
 <a href="https://github.com/SadeeshaJayaweera">
-<img height="180em" src="./profile/stats.svg" alt="GitHub Statistics"/>
+<img height="180em" src="./profile/stats.svg" alt="GitHub Lifetime Statistics"/>
 </a>
 
 <a href="https://github.com/SadeeshaJayaweera">
-<img height="180em" src="./profile/top-langs.svg" alt="Top Languages"/>
+<img height="180em" src="./profile/top-langs.svg" alt="GitHub Language Distribution"/>
 </a>
+
+</div>
+
+<br/>
+
+### 📈 2026 Contribution Activity
+
+<div align="center">
+
+<img
+  src="./profile/contributions-2026.svg"
+  alt="2026 GitHub Contribution Activity"
+  width="460"
+/>
 
 </div>
 
@@ -332,11 +346,15 @@ Experimenting with AI where it can make software more useful, intelligent or eff
 
 <br/>
 
-### 📈 Contribution History
+### 🐍 Contribution History
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SadeeshaJayaweera/SadeeshaJayaweera/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution History"/>
+<img
+  src="https://raw.githubusercontent.com/SadeeshaJayaweera/SadeeshaJayaweera/output/github-contribution-grid-snake-dark.svg"
+  alt="GitHub Contribution History"
+  width="100%"
+/>
 
 </div>
 
