@@ -14,14 +14,16 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/sadeesha-jayaweera">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</div>
+<br>
+<div align="center">
+
+<a href="https://user-badge.committers.top/sri_lanka/SadeeshaJayaweera">
+<img src="https://user-badge.committers.top/sri_lanka/SadeeshaJayaweera.svg" alt="Sri Lanka GitHub Commits Ranking"/>
 </a>
-<a href="https://sadeeshajayaweera.github.io">
-<img src="https://img.shields.io/badge/Portfolio-Visit-1769D2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="mailto:sadeesha.jayaweera@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-DB5260?style=for-the-badge&logo=gmail&logoColor=white"/>
+
+<a href="https://user-badge.committers.top/sri_lanka_public/SadeeshaJayaweera">
+<img src="https://user-badge.committers.top/sri_lanka_public/SadeeshaJayaweera.svg" alt="Sri Lanka GitHub Contributions Ranking"/>
 </a>
 
 </div>
@@ -35,6 +37,8 @@
 <img src="https://img.shields.io/github/stars/sadeeshajayaweera?label=Stars&style=flat-square&color=1769D2" alt="Stars"/>
 
 </div>
+
+
 
 ---
 
@@ -297,28 +301,6 @@ Experimenting with AI where it can make software more useful, intelligent or eff
 
 </tr>
 </table>
-
-<br/>
-
----
-
-## 📊 GitHub Analytics
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=SadeeshaJayaweera&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=SadeeshaJayaweera&include_all_commits=true&theme=light_github)
-
-<br/>
-
-<div align="center">
-
-<a href="https://user-badge.committers.top/sri_lanka/SadeeshaJayaweera">
-<img src="https://user-badge.committers.top/sri_lanka/SadeeshaJayaweera.svg" alt="Sri Lanka GitHub Commits Ranking"/>
-</a>
-
-<a href="https://user-badge.committers.top/sri_lanka_public/SadeeshaJayaweera">
-<img src="https://user-badge.committers.top/sri_lanka_public/SadeeshaJayaweera.svg" alt="Sri Lanka GitHub Contributions Ranking"/>
-</a>
-
-</div>
 
 <br/>
 
