@@ -176,7 +176,7 @@ iterate and simplify.
 <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
 </p>
 
-### Customer Success, Technical Support & L2 Investigation
+### Customer Success & Technical Support 
 
 <p>
 <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
