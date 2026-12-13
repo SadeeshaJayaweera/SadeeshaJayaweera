@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Sadeesha Jayaweera&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 90, Total Commits  : 3544, Total PRs: 197, Total Issues: 37, Contributed to (last year): 2</desc>
+        <desc id="descId">Total Stars Earned: 90, Total Commits  : 3533, Total PRs: 197, Total Issues: 37, Contributed to (last year): 2</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 60.13209428114148;
+        stroke-dashoffset: 60.15812449865463;
       }
     }
   
