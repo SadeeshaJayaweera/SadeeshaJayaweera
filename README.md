@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,35:102B50,70:1769D2,100:22D3EE&height=200&section=header&text=Sadeesha%20Jayaweera&fontSize=68&fontAlignY=35&animation=twinkling&fontColor=FFFFFF" width="100%"/>
@@ -38,8 +37,6 @@
 
 </div>
 
-
-
 ---
 
 ## 👨‍💻 About Me
@@ -62,14 +59,14 @@ I'm particularly interested in building software that solves **specific, observa
 
 ### What I Like Building
 
-* 🔌 API integrations, webhooks and automation
-* 🛠️ Tools that remove repetitive manual work
-* 🌐 Full-stack web applications
-* 🧩 SaaS utilities and productivity tools
-* 📊 Data-driven dashboards and internal tools
-* 🤖 Practical AI-powered applications
-* ☁️ Cloud-connected applications and services
-* ⚙️ Small systems that turn inefficient processes into simpler ones
+- 🔌 API integrations, webhooks and automation
+- 🛠️ Tools that remove repetitive manual work
+- 🌐 Full-stack web applications
+- 🧩 SaaS utilities and productivity tools
+- 📊 Data-driven dashboards and internal tools
+- 🤖 Practical AI-powered applications
+- ☁️ Cloud-connected applications and services
+- ⚙️ Small systems that turn inefficient processes into simpler ones
 
 **Notice a problem → Understand it → Build the solution.**
 
@@ -319,6 +316,18 @@ Experimenting with AI where it can make software more useful, intelligent or eff
 <img src="https://img.shields.io/badge/Hacktoberfest-Participant-1769D2?style=for-the-badge&logo=hacktoberfest&logoColor=white"/>
 <img src="https://img.shields.io/badge/Open_Source-Contributor-1769D2?style=for-the-badge&logo=github&logoColor=white"/>
 
+</div>
+
+---
+
+## 📊 GitHub Activity & Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SadeeshaJayaweera&show_icons=true&include_all_commits=true&count_private=true&bg_color=080F1E&title_color=22D3EE&icon_color=1769D2&text_color=FFFFFF&border_color=102B50" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SadeeshaJayaweera&layout=compact&langs_count=8&bg_color=080F1E&title_color=22D3EE&text_color=FFFFFF&border_color=102B50" alt="Top Languages" />
+</div>
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SadeeshaJayaweera&background=080F1E&border=102B50&stroke=102B50&ring=22D3EE&fire=1769D2&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=60A5FA&dates=94A3B8" alt="GitHub Streak" />
 </div>
 
 ---
