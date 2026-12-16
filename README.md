@@ -323,11 +323,22 @@ Experimenting with AI where it can make software more useful, intelligent or eff
 ## 📊 GitHub Activity & Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SadeeshaJayaweera&show_icons=true&include_all_commits=true&count_private=true&bg_color=080F1E&title_color=22D3EE&icon_color=1769D2&text_color=FFFFFF&border_color=102B50" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SadeeshaJayaweera&layout=compact&langs_count=8&bg_color=080F1E&title_color=22D3EE&text_color=FFFFFF&border_color=102B50" alt="Top Languages" />
-</div>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SadeeshaJayaweera&background=080F1E&border=102B50&stroke=102B50&ring=22D3EE&fire=1769D2&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=60A5FA&dates=94A3B8" alt="GitHub Streak" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=SadeeshaJayaweera&show_icons=true&count_private=true&bg_color=080F1E&title_color=22D3EE&icon_color=1769D2&text_color=FFFFFF&border_color=102B50" alt="GitHub Stats" />
+
+<br/>
+
+<table>
+  <tr>
+    <td align="center" valign="middle" width="50%">
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=SadeeshaJayaweera&background=080F1E&border=102B50&stroke=102B50&ring=22D3EE&fire=1769D2&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=60A5FA&dates=94A3B8" alt="GitHub Streak & Contributions" />
+    </td>
+    <td align="center" valign="middle" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SadeeshaJayaweera&layout=compact&langs_count=8&bg_color=080F1E&title_color=22D3EE&text_color=FFFFFF&border_color=102B50" alt="Most Used Languages" />
+    </td>
+  </tr>
+</table>
+
 </div>
 
 ---
