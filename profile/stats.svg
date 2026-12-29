@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Sadeesha Jayaweera&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 86, Total Commits  : 4678, Total PRs: 384, Total Issues: 222, Contributed to (last year): 18</desc>
+        <desc id="descId">Total Stars Earned: 86, Total Commits  : 4687, Total PRs: 394, Total Issues: 225, Contributed to (last year): 20</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 47.799063069242166;
+        stroke-dashoffset: 47.745482036304146;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >384</text>
+      >394</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >222</text>
+      >225</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >18</text>
+      >20</text>
     </g>
   </g>
     </svg>
